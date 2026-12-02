@@ -1,0 +1,11 @@
+---
+layout: default
+title: Participants
+---
+{% for participant in site.data.participants %}
+  <div class="participant">
+    <h3>{{ participant.nom }}</h3>
+    <p><strong>Organisme:</strong> {{ participant.organisme }}</p>
+    <p><strong>Statut:</strong> {{ participant.statut }}</p>
+  </div>
+{% endfor %}
